@@ -19,7 +19,7 @@
 (use-package emacs
   :custom
   (auto-save-default nil)
-  (custom-enabled-themes '(ef-duo-dark))
+  (custom-enabled-themes '(ef-trio-dark))
   (fill-column 80)
   (indent-tabs-mode nil)
   (inhibit-startup-screen t)
